@@ -19,6 +19,13 @@ I build **scalable web & mobile applications**, craft clean UX, and explore **AI
 
 ---
 
+## 🏢 What I Build
+
+- **[Assignment Byte](https://www.assignmentbyte.org/)** — free study tools (citation generators, CGPA and grade calculators, a paraphraser) plus academic writing help.
+- **[Assignment Nepal](https://www.assignmentnepal.org/)** — the same for students in Nepal: thesis and dissertation support, and free tools built around Nepali university formats.
+
+---
+
 ## 💡 Core Expertise
 
 * **Full-Stack Development:** Expert in the MERN/PERN stack and robust Python backends (Django, NestJS, Node.js).
@@ -96,3 +103,4 @@ I'm actively looking for exciting opportunities and collaborations on projects i
 
 
 💬 Always open for collaborations and discussions — drop me an email or connect on LinkedIn!  
+
